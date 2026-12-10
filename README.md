@@ -74,29 +74,17 @@ The evaluation focuses on two main aspects:
 
 Clone the repository:
 
-```bash
 git clone https://github.com/Aysel1114/privacy-preserving-synthetic-financial-data.git
+
 cd privacy-preserving-synthetic-financial-data
-```
 
 Install dependencies:
 
-```bash
 pip install -r requirements.txt
-```
 
-Run the Streamlit application:
+Run the Streamlit dashboard:
 
-```bash
 streamlit run app.py
-```
-
-## Team 3
-
-- Ismayil
-- Aysel
-- Ali
-- Ravana
 
 ## Project Title
 
