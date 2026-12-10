@@ -1,0 +1,4 @@
+Synthetic data,Attack AUC,Median dist. members,Median dist. non-members
+Gaussian Copula,0.5054,0.1614,0.1631
+CTGAN,0.4995,0.1031,0.1029
+CTGAN + target conditioning,0.5003,0.1026,0.103

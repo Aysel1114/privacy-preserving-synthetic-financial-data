@@ -1,0 +1,5 @@
+Data,Overall quality,Column Shapes,Column Pair Trends,ROC-AUC,F1,Median DCR,Exact copies (%),Default rate
+Real data (reference),,,,0.7614,0.4477,0.0695,0.12,0.2212
+Gaussian Copula,0.9026,0.8347,0.9705,0.6792,0.003,0.2086,0.0,0.221
+CTGAN,0.9172,0.9139,0.9206,0.7406,0.4859,0.1156,0.0,0.282
+CTGAN + target conditioning,0.919,0.9172,0.9209,0.7339,0.4175,0.1159,0.0,0.2212
